@@ -1,7 +1,14 @@
-Welcome to the GT wiki!
+# GreenThumb Project Wiki
 
-## Table of Contents
-- [Introduction](./Introduction.md)
-- [Getting Started](./Getting-Started.md)
-- [API Documentation](./API-Documentation.md)
-- [User Guide](./User-Guide.md)
+Welcome to the GreenThumb Project Wiki! Here you'll find detailed documentation on how to set up, configure, and use the GreenThumb application.
+
+## Contents
+- [Introduction](./Introduction)
+- [Installation](./Installation)
+- [Configuration](./Configuration)
+- [API Documentation](./API-Documentation)
+- [Usage](./Usage)
+- [Models](./Models)
+- [Controllers](./Controllers)
+- [Routes](./Routes)
+- [Database Setup](./Database-Setup)
