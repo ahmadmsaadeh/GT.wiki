@@ -117,6 +117,7 @@
   "quantity": 10,
   "available_from": "2023-04-01T00:00:00.000Z"
 }
+```
 
 **Response:**
 ```json
@@ -145,6 +146,7 @@
   "quantity": 5,
   "available_from": "2023-04-01T00:00:00.000Z"
 }
+```
 
 ### DELETE /Resources/
 
