@@ -299,6 +299,7 @@
   "username": "exampleUser",
   "email": "exampleUser@example.com"
 }
+```
 ## UserRoleController
 ### GET /userroles
 **Description:** Retrieves all user roles.
@@ -398,7 +399,6 @@
 **Response:**
 
 ```json
-Copy code
 [
   {
     "id": 1,
@@ -419,6 +419,7 @@ Copy code
   "user_id": 1,
   "garden_id": 1
 }
+```
 ### GET /gardenMembership/user_id/
 **Description:** Retrieves garden memberships by user ID.
 
@@ -584,6 +585,7 @@ Copy code
   },
   ...
 ]
+```
 ### GET /knowledgeBase/
 **Description:** Retrieves a knowledge base entry by ID.
 
@@ -692,6 +694,7 @@ Copy code
   "crop_type": "Carrots",
   "recommended_fertilizer": "Compost"
 }
+```
 **Response:**
 
 ```json
@@ -704,6 +707,7 @@ Copy code
     "recommended_fertilizer": "Compost"
   }
 }
+```
 ### DELETE /soilAndCrop/
 **Description:** Deletes soil and crop data by ID.
 
@@ -713,6 +717,7 @@ Copy code
 {
   "message": "Soil and crop data deleted successfully"
 }
+```
 ### PATCH /soilAndCrop/
 **Description:** Updates soil and crop data by ID.
 
@@ -722,6 +727,7 @@ Copy code
 {
   "recommended_fertilizer": "Organic Compost"
 }
+```
 **Response:**
 
 ```json
@@ -734,6 +740,7 @@ Copy code
     "recommended_fertilizer": "Organic Compost"
   }
 }
+```
 ## CropController
 ### GET /crops
 **Description:** Retrieves all crops.
@@ -775,6 +782,7 @@ Copy code
   "variety": "Romaine",
   "planting_season": "Fall"
 }
+```
 **Response:**
 
 ```json
@@ -807,6 +815,7 @@ Copy code
 {
   "planting_season": "Summer"
 }
+```
 **Response:**
 
 ```json
