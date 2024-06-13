@@ -29,7 +29,7 @@
   "password": "examplePassword"
 }
 
-Response:
+**Response:**
 
 ```json
 {
