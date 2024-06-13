@@ -24,12 +24,12 @@
 
 **Request:**
 ```json
-[
-{
-  "username": "exampleUser",
-  "password": "examplePassword"
-}
-]
+`[`
+`{`
+  `"username": "exampleUser",`
+  `"password": "examplePassword"`
+`}`
+`]`
 ## **Request:**
 ## ```json
 {
