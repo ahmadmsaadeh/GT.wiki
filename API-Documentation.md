@@ -24,16 +24,16 @@
 
 **Request:**
 ```json
-{
-  "username": "exampleUser",
-  "password": "examplePassword"
-}
+`{`
+  `"username": "exampleUser",`
+  `"password": "examplePassword"`
+`}`
 
 **Response:**
-{
-  "message": "Login successful",
-  "token": "exampleToken"
-}
+`{`
+  `"message": "Login successful",`
+  `"token": "exampleToken"`
+`}`
 
 
 ### POST /auth/signup
@@ -42,23 +42,23 @@
 
 **Request:**
 ```json
-{
-  "username": "newUser",
-  "email": "newUser@example.com",
-  "password": "newPassword"
-}
+`{`
+  `"username": "newUser",`
+  `"email": "newUser@example.com",`
+  `"password": "newPassword"`
+`}`
 
 
 **Response:**
 ```json
-{
-  "message": "Signup successful",
-  "user": {
-    "id": 1,
-    "username": "newUser",
-    "email": "newUser@example.com"
-  }
-}
+`{`
+  `"message": "Signup successful",`
+  `"user": {`
+    `"id": 1,`
+    `"username": "newUser",`
+    `"email": "newUser@example.com"`
+  `}`
+`}`
 
 ## WeatherController
 
@@ -68,21 +68,21 @@
 
 **Request:**
 ```json
-{
-  "latitude": 40.7128,
-  "longitude": -74.0060
-}
+`{`
+  `"latitude": 40.7128,`
+  `"longitude": -74.0060`
+`}`
 
 
 
 **Response:**
 ```json
-{
-  "location": "New York",
-  "temperature": "22°C",
-  "humidity": "60%",
-  "description": "Clear sky"
-}
+`{`
+  `"location": "New York",`
+  `"temperature": "22°C",`
+  `"humidity": "60%",`
+  `"description": "Clear sky"`
+`}`
 
 ## ResourceController
 
@@ -92,16 +92,16 @@
 
 **Response:**
 ```json
-[
-  {
-    "id": 1,
-    "name": "Watering Can",
-    "type": "Tool",
-    "quantity": 5,
-    "available_from": "2023-04-01T00:00:00.000Z"
-  },
-  ...
-]
+`[`
+  `{`
+    `"id": 1,`
+    `"name": "Watering Can",`
+    `"type": "Tool",`
+    `"quantity": 5,`
+    `"available_from": "2023-04-01T00:00:00.000Z"`
+  `},`
+  `...`
+`]`
 
 ### POST /Resources
 
@@ -109,25 +109,25 @@
 
 **Request:**
 ```json
-{
-  "name": "Shovel",
-  "type": "Tool",
-  "quantity": 10,
-  "available_from": "2023-04-01T00:00:00.000Z"
-}
+`{`
+  `"name": "Shovel",`
+  `"type": "Tool",`
+  `"quantity": 10,`
+  `"available_from": "2023-04-01T00:00:00.000Z"`
+`}`
 
 **Response:**
 ```json
-{
-  "message": "Resource added successfully",
-  "resource": {
-    "id": 2,
-    "name": "Shovel",
-    "type": "Tool",
-    "quantity": 10,
-    "available_from": "2023-04-01T00:00:00.000Z"
-  }
-}
+`{`
+  `"message": "Resource added successfully",`
+  `"resource": {`
+    `"id": 2,`
+    `"name": "Shovel",`
+    `"type": "Tool",`
+    `"quantity": 10,`
+    `"available_from": "2023-04-01T00:00:00.000Z"`
+  `}`
+`}`
 
 ### GET /Resources/
 
@@ -135,13 +135,13 @@
 
 **Response:**
 ```json
-{
-  "id": 1,
-  "name": "Watering Can",
-  "type": "Tool",
-  "quantity": 5,
-  "available_from": "2023-04-01T00:00:00.000Z"
-}
+`{`
+  `"id": 1,`
+  `"name": "Watering Can",`
+  `"type": "Tool",`
+  `"quantity": 5,`
+  `"available_from": "2023-04-01T00:00:00.000Z"`
+`}`
 
 ### DELETE /Resources/
 
@@ -149,9 +149,9 @@
 
 **Response:**
 ```json
-{
-  "message": "Resource deleted successfully"
-}
+`{`
+  `"message": "Resource deleted successfully"`
+`}`
 
 ### PATCH /Resources/
 
@@ -159,19 +159,19 @@
 
 **Request:**
 ```json
-{
-  "quantity": 15
-}
+`{`
+  `"quantity": 15`
+`}`
 
 **Response:**
 ```json
-{
-  "message": "Resource updated successfully",
-  "resource": {
-    "id": 1,
-    "name": "Watering Can",
-    "type": "Tool",
-    "quantity": 15,
-    "available_from": "2023-04-01T00:00:00.000Z"
-  }
-}
+`{`
+  `"message": "Resource updated successfully",`
+  `"resource": {`
+    `"id": 1,`
+    `"name": "Watering Can",`
+    `"type": "Tool",`
+    `"quantity": 15,`
+    `"available_from": "2023-04-01T00:00:00.000Z"`
+  `}`
+`}`
