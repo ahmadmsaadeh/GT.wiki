@@ -29,8 +29,8 @@
   "password": "examplePassword"
 }
 
-**Request:**
-```json
+## **Request:**
+## ```json
 {
   "username": "exampleUser",
   "password": "examplePassword"
