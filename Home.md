@@ -220,3 +220,6 @@ The application uses the following routes to expose endpoints that interact with
 - PUT `/:id`: Updates a garden by ID.
 - DELETE `/:id`: Deletes a garden by ID.
 
+# Conclusion
+
+This concludes the overview of the project structure and functionality implemented in this repository. For detailed information on each endpoint, refer to the corresponding controller and route definitions above. If you have any questions or need further assistance, please reach out.
