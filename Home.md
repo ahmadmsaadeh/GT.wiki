@@ -1,3 +1,38 @@
 # Introduction
 
 Welcome to the project wiki for [Project Name]! This repository contains an application built with Node.js, Express.js, and Sequelize ORM. The project aims to [briefly describe the purpose of the project and its goals].
+
+## Table of Contents
+
+- [Introduction](#introduction)
+- [Database Setup](database-setup)
+  - [Models](database-setup#models)
+- [Controllers](controllers)
+  - [AuthController](controllers#authcontroller)
+  - [CropController](controllers#cropcontroller)
+  - [CropScheduleController](controllers#cropschedulecontroller)
+  - [GardenController](controllers#gardencontroller)
+  - [GardenMembershipController](controllers#gardenmembershipcontroller)
+  - [KnowledgeBaseController](controllers#knowledgebasecontroller)
+  - [LocalPartnershipController](controllers#localpartnershipcontroller)
+  - [ResourceController](controllers#resourcecontroller)
+  - [SoilAndCropController](controllers#soilandcropcontroller)
+  - [UserController](controllers#usercontroller)
+  - [UserRoleController](controllers#userrolecontroller)
+  - [VolunteersController](controllers#volunteerscontroller)
+  - [WeatherController](controllers#weathercontroller)
+- [Routes](routes)
+  - [/auth](routes#auth)
+  - [/Weather](routes#weather)
+  - [/Resources](routes#resources)
+  - [/Volunteers](routes#volunteers)
+  - [/users](routes#users)
+  - [/userroles](routes#userroles)
+  - [/gardenMembership](routes#gardenmembership)
+  - [/LocalPartnership](routes#localpartnership)
+  - [/KnowledgeBase](routes#knowledgebase)
+  - [/SoilAndCrop](routes#soilandcrop)
+  - [/Crop](routes#crop)
+  - [/CropSchedule](routes#cropschedule)
+  - [/garden](routes#garden)
+- [Conclusion](conclusion)
