@@ -30,7 +30,6 @@
 }
 
 **Response:**
-
 ```json
 {
   "message": "Login successful",
