@@ -63,25 +63,34 @@
 ```
 ## WeatherController
 
-### GET /Weather
+### GET /api/Weather?lat=value&lon=value
 
 **Description:** Retrieves weather data based on latitude and longitude.
-
-**Request:**
-```json
-{
-  "latitude": 40.7128,
-  "longitude": -74.0060
-}
-```
 
 **Response:**
 ```json
 {
-  "location": "New York",
-  "temperature": "22°C",
-  "humidity": "60%",
-  "description": "Clear sky"
+    "location": {
+        "name": "Nabulus",
+        "region": "",
+        "country": "Palestine",
+        "lat": 32.22,
+        "lon": 35.26,
+        "tz_id": "Asia/Hebron",
+        "localtime_epoch": 1718293623,
+        "localtime": "2024-06-13 18:47"
+    },
+    "current": {
+        "last_updated": "2024-06-13 18:45",
+        "temp_c": 32.1,
+        "is_day": 1,
+        "condition": {
+            "text": "Sunny"
+        },
+        "wind_kph": 11.2,
+        "pressure_mb": 1008,
+        "cloud": 0
+    }
 }
 ```
 
