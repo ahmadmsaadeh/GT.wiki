@@ -83,10 +83,10 @@ The database for this project is configured using Sequelize, which is a promise-
 - Attributes: `id`, `name`, `type`, `contact`
 
 ### UserRole
-- Attributes: `id`, `role_name`, `description`
+- Attributes: `id`, `username`,`role_name`, `description`
 
 ### GardenMembership
-- Attributes: `id`,`username`, `user_id`, `garden_id`
+- Attributes: `id`, `user_id`, `garden_id`
 - Relationships:
   - `belongsTo` relationship with `User`
   - `belongsTo` relationship with `Garden`
