@@ -1,6 +1,6 @@
 # Introduction
 
-Welcome to the project wiki for [Project Name]! This repository contains an application built with Node.js, Express.js, and Sequelize ORM. The project aims to [briefly describe the purpose of the project and its goals].
+Welcome to the project wiki for Green Thumb! This repository contains an application built with Node.js, Express.js, and Sequelize ORM. The project aims  to provide a backend application programming interface (API) for a platform that supports community-driven food production, urban gardening, and sustainable living. The project's goal is to build a solid backend that enables people, groups, and organizations engaged in urban gardening and sustainable living practices to work together, share knowledge, and access resources.
 
 ## Table of Contents
 
