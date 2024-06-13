@@ -86,7 +86,7 @@ The database for this project is configured using Sequelize, which is a promise-
 - Attributes: `id`, `role_name`, `description`
 
 ### GardenMembership
-- Attributes: `id`, `user_id`, `garden_id`
+- Attributes: `id`,`username`, `user_id`, `garden_id`
 - Relationships:
   - `belongsTo` relationship with `User`
   - `belongsTo` relationship with `Garden`
