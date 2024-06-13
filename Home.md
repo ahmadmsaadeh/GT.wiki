@@ -69,10 +69,10 @@ The database for this project is configured using Sequelize, which is a promise-
   - `belongsTo` relationship with `Crop`
 
 ### Resource
-- Attributes: `id`, `name`, `type`, `quantity`, `available_from`
+- Attributes: `id`, `name`, `type`, `quantity`, `available_from`, `createdAt`, `updatedAt` 
 
 ### Volunteer
-- Attributes: `id`, `name`, `contact`, `role`
+- Attributes: `id`, `name`, `contact`, `role`, `createdAt`, `updatedAt` 
 
 ### KnowledgeBase
 - Attributes: `id`, `title`, `content`, `contributor_id`
