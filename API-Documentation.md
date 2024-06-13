@@ -96,189 +96,258 @@
 
 ## ResourceController
 
-### GET /Resources
+### GET /api/Resources
 
 **Description:** Retrieves all resources.
 
 **Response:**
 ```json
 [
-  {
-    "id": 1,
-    "name": "Watering Can",
-    "type": "Tool",
-    "quantity": 5,
-    "available_from": "2023-04-01T00:00:00.000Z"
-  },
-  ...
+  "status": "success",
+    "results": 3,
+    "data": {
+        "resources": [
+            {
+                "id": 10,
+                "name": "r1",
+                "type": "t1",
+                "quantity": 10,
+                "available_from": null,
+                "createdAt": null,
+                "updatedAt": null
+            },
+            {
+                "id": 20,
+                "name": "r2",
+                "type": "t2",
+                "quantity": 20,
+                "available_from": null,
+                "createdAt": null,
+                "updatedAt": null
+            },
+            ...
+        ]
+    }
+  
 ]
 ```
 
-### POST /Resources
+### POST /api/Resources
 
 **Description:** Adds a new resource.
 
 **Request:**
 ```json
 {
-  "name": "Shovel",
-  "type": "Tool",
-  "quantity": 10,
-  "available_from": "2023-04-01T00:00:00.000Z"
+    "name": "resTest",
+    "type": "typeTest",
+    "quantity": 169,
+    "available_from": "2012-12-12"
 }
 ```
 
 **Response:**
 ```json
 {
-  "message": "Resource added successfully",
-  "resource": {
-    "id": 2,
-    "name": "Shovel",
-    "type": "Tool",
-    "quantity": 10,
-    "available_from": "2023-04-01T00:00:00.000Z"
-  }
+    "message": "Resource added successfully.",
+    "resource": {
+        "id": 26,
+        "name": "resTest",
+        "type": "typeTest",
+        "quantity": 169,
+        "available_from": "2012-12-12T00:00:00.000Z",
+        "updatedAt": "2024-06-13T15:52:33.867Z",
+        "createdAt": "2024-06-13T15:52:33.867Z"
+    }
 }
 ```
 
-### GET /Resources/
+### GET /api/Resources/id
 
 **Description:** Retrieves a specific resource by ID.
 
 **Response:**
 ```json
 {
-  "id": 1,
-  "name": "Watering Can",
-  "type": "Tool",
-  "quantity": 5,
-  "available_from": "2023-04-01T00:00:00.000Z"
+    "status": "success",
+    "data": {
+        "resource": {
+            "id": 26,
+            "name": "resTest",
+            "type": "typeTest",
+            "quantity": 169,
+            "available_from": "2012-12-12T00:00:00.000Z",
+            "createdAt": "2024-06-13T15:52:33.000Z",
+            "updatedAt": "2024-06-13T15:52:33.000Z"
+        }
+    }
 }
 ```
 
-### DELETE /Resources/
+### DELETE /api/Resources/26
 
 **Description:** Deletes a resource by ID.
 
 **Response:**
 ```json
 {
-  "message": "Resource deleted successfully"
+    "status": "success",
+    "message": "Resource deleted successfully"
 }
 ```
 
-### PATCH /Resources/
+### PATCH /api/Resources/20
 
-**Description:** Updates a resource by ID.
+**Description:** Updates a resource by ID. You can leave any field empty in the request body to keep it as is.
 
 **Request:**
 ```json
 {
-  "quantity": 15
+    "name": "updateTest",
+    "type": "updateTest",
+    "quantity": 10,
+    "available_from": "2023-10-12"
 }
 ```
 
 **Response:**
 ```json
 {
-  "message": "Resource updated successfully",
-  "resource": {
-    "id": 1,
-    "name": "Watering Can",
-    "type": "Tool",
-    "quantity": 15,
-    "available_from": "2023-04-01T00:00:00.000Z"
-  }
+    "status": "success",
+    "message": "Resource updated successfully",
+    "data": {
+        "resource": {
+            "id": 20,
+            "name": "updateTest",
+            "type": "updateTest",
+            "quantity": 100,
+            "available_from": "2023-12-12T00:00:00.000Z",
+            "createdAt": null,
+            "updatedAt": "2024-06-13T15:55:05.356Z"
+        }
+    }
 }
 ```
 
 ## VolunteersController
-### GET /Volunteers
+### GET /api/Volunteers
 **Description:** Retrieves all volunteers.
 
 **Response:**
 
 ```json
-[
-  {
-    "id": 1,
-    "name": "John Doe",
-    "contact": "johndoe@example.com",
-    "role": "Gardener"
-  },
-  ...
-]
+{
+    "status": "success",
+    "results": 6,
+    "data": {
+        "volunteers": [
+            {
+                "id": 2,
+                "name": "nameTest",
+                "contact": "contactTest",
+                "role": "role",
+                "createdAt": "2024-06-10T07:45:10.000Z",
+                "updatedAt": "2024-06-10T07:45:10.000Z"
+            },
+            {
+                "id": 3,
+                "name": "nameTest",
+                "contact": "contactTest",
+                "role": "role",
+                "createdAt": "2024-06-10T07:45:12.000Z",
+                "updatedAt": "2024-06-10T07:45:12.000Z"
+            },
+            ...
+        ]
+    }
+}
 ```
-### POST /Volunteers
+### POST /api/Volunteers
 **Description:** Adds a new volunteer.
 
 **Request:**
 
 ```json
 {
-  "name": "Jane Doe",
-  "contact": "janedoe@example.com",
-  "role": "Coordinator"
+    "name": "nameTest",
+    "contact": "contactTest",
+    "role": "role"
 }
 ```
 **Response:**
 
 ```json
 {
-  "message": "Volunteer added successfully",
-  "volunteer": {
-    "id": 2,
-    "name": "Jane Doe",
-    "contact": "janedoe@example.com",
-    "role": "Coordinator"
-  }
+    "message": "Volunteer added successfully.",
+    "volunteer": {
+        "id": 9,
+        "name": "nameTest",
+        "contact": "contactTest",
+        "role": "role",
+        "updatedAt": "2024-06-13T16:00:34.360Z",
+        "createdAt": "2024-06-13T16:00:34.360Z"
+    }
 }
 ```
-### GET /Volunteers/
+### GET /api/Volunteers/id
 **Description:** Retrieves a specific volunteer by ID.
 
 **Response:**
 
 ```json
 {
-  "id": 1,
-  "name": "John Doe",
-  "contact": "johndoe@example.com",
-  "role": "Gardener"
+    "status": "success",
+    "data": {
+        "volunteer": {
+            "id": 7,
+            "name": "updateTest",
+            "contact": "updateTest",
+            "role": "updateTest",
+            "createdAt": "2024-06-10T07:45:16.000Z",
+            "updatedAt": "2024-06-10T07:47:50.000Z"
+        }
+    }
 }
 ```
-### DELETE /Volunteers/
+### DELETE /api/Volunteers/id
 **Description:** Deletes a volunteer by ID.
 
 **Response:**
 
 ```json
 {
-  "message": "Volunteer deleted successfully"
+    "status": "success",
+    "message": "Volunteer deleted successfully"
 }
 ```
-### PATCH /Volunteers/
-**Description:** Updates a volunteer by ID.
+### PATCH /api/Volunteers/id
+**Description:** Updates a volunteer by ID. You can leave any field empty in the request body to keep it as is.
 
 **Request:**
 
 ```json
 {
-  "role": "Supervisor"
+    "name": "updateTest",
+    "contact": "updateTest",
+    "role": "updateTest"
 }
 ```
 **Response:**
 
 ```json
 {
-  "message": "Volunteer updated successfully",
-  "volunteer": {
-    "id": 1,
-    "name": "John Doe",
-    "contact": "johndoe@example.com",
-    "role": "Supervisor"
-  }
+    "status": "success",
+    "message": "Volanteer updated successfully",
+    "data": {
+        "volanteer": {
+            "id": 9,
+            "name": "updateTest",
+            "contact": "updateTest",
+            "role": "updateTest",
+            "createdAt": "2024-06-13T16:00:34.000Z",
+            "updatedAt": "2024-06-13T16:03:49.268Z"
+        }
+    }
 }
 ```
 ## UserController
