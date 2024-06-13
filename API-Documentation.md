@@ -28,3 +28,10 @@
   "username": "exampleUser",
   "password": "examplePassword"
 }
+
+Response:
+```json
+{
+  "message": "Login successful",
+  "token": "exampleToken"
+}
